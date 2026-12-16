@@ -1,0 +1,28 @@
+#define yashwanth 11
+#define charan 12
+#define thufaa 13
+
+void setup() {
+  pinMode(yashwanth, OUTPUT);
+  pinMode(charan, OUTPUT);
+  pinMode(thufaa, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(yashwanth, HIGH);
+  
+  digitalWrite(charan, LOW);
+  digitalWrite(thufaa, LOW);
+  delay(1000);
+  digitalWrite(thufaa, HIGH);
+  
+  digitalWrite(charan, LOW);
+  digitalWrite(yashwanth,LOW);
+  delay(1000);
+  digitalWrite(charan, HIGH);
+  
+  digitalWrite(thufaa, LOW);
+  digitalWrite(yashwanth,LOW);
+  delay(1000);
+    
+}
